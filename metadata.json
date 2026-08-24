@@ -1,0 +1,6 @@
+{
+  "name": "Coğrafi Personel ve Araç Takip Sistemi",
+  "description": "Personel ve araçların canlı coğrafi konum takibi, rota analizi, bölge ve görev yönetimi sistemi",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
