@@ -1573,3 +1573,5 @@ export const api = {
   deleteGorevNoktasi,
   getAskicbsGorevNoktalari
 };
+
+export default api;
