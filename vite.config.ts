@@ -5,6 +5,11 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Uygulama kokte degil, bir alt yolda yayinlaniyor (ornegin /ats-test/). Vite'in
+    // varsayilani mutlak yol uretir (src="/assets/...") ve o yol site kokune cozulup 404
+    // verir. './' ile goreli yol uretilir; yayin sunucusu HTML'e <base href="/<slug>/">
+    // enjekte ettigi icin dogru yere cozulur ve slug build'e GOMULMEZ (tek build, her slug).
+    base: './',
     plugins: [react(), tailwindcss()],
     css: {
       postcss: {},
